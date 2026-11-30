@@ -12,3 +12,5 @@ Loom 是一套自托管聊天客户端、服务端和 DSH 智能体插件。这�
 
 - [组件策划案](docs/roadmap.md)
 - [同步进度与版本兼容](docs/status.md)
+- [部署到首次收发消息](docs/quickstart.md)
+- [AI 协作入口](AGENTS.md)
