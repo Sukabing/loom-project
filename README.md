@@ -9,6 +9,7 @@ Loom 是一套自托管聊天客户端、服务端和 DSH 智能体插件。这�
 | [loom-client](https://github.com/Sukabing/loom-client) | Flutter 聊天客户端 |
 | [loom-server](https://github.com/Sukabing/loom-server) | Go 服务端、SQLite、部署与恢复 |
 | [loom-agent](https://github.com/Sukabing/loom-agent) | DSH 插件，包含 loom-agent、loom-bridge 和 loom-runner |
+| [dsh-meme-manager](https://github.com/Sukabing/dsh-meme-manager) | 可选 DSH 表情包插件，带终端图库管理、Loom 会话绑定和 AstrBot 图库导入 |
 
 - [组件策划案](docs/roadmap.md)
 - [同步进度与版本兼容](docs/status.md)
