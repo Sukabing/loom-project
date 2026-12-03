@@ -15,3 +15,11 @@
 | 组件 | 当前进度 | 验证状态 |
 | --- | --- | --- |
 | Loom Longing | 基于上游 dsh-longing 1.16.0，新增状态、历史、日记与设置终端面板 | 241 项测试通过，已验证宽屏、窄屏和终端编辑流程 |
+
+Loom Longing 的管理终端可以发现同一 DSH 实例中的可选插件。三个组件各自安装和保存数据，原 DSH 包名分别为 `dsh-life-core`、`dsh-daily-schedule`、`dsh-virtual-environment`。
+
+| 可选组件 | 管理终端 |
+| --- | --- |
+| Loom Life Core 0.3.0 | 调整感知周期、安排或结束休息 |
+| Loom Daily Schedule 0.4.1 | 查看日程和调整生成及注入参数 |
+| Loom Virtual Apartment 0.2.0 | 查看公寓状态和操作房间、服装与物品 |
